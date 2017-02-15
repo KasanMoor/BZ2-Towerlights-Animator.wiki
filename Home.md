@@ -1,5 +1,17 @@
 Welcome to the BZ2-Towerlights-Animator wiki!
 
+List of Features:
+Define how animations are created for glasses, and how they are played
+better song animation connectivity
+storing connfiguration in seperate files. 
+install script/readme
+
+import/export effects. import library like meteors
+math generated effects. enter your function and get an effect.
+click and drag vs just click.
+Letters/ text type your text, select scrolling direction/style/colors/timing
+select multiple frames
+
 Guide to GitHub:
 http://rogerdudler.github.io/git-guide/
 
