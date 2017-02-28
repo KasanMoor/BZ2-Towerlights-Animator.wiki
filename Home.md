@@ -20,3 +20,15 @@ http://doc.qt.io/
 
 QT download:
 https://www.qt.io/download-open-source/?hsCtaTracking=f977210e-de67-475f-a32b-65cec207fd03%7Cd62710cd-e1db-46aa-8d4d-2f1c1ffdacea&__hstc=152220518.6ef5ed8000709f91ea32747987f13cc5.1486502166590.1486502166590.1486502166590.1&__hssc=152220518.4.1486502166590&__hsfp=3822036786
+
+Expo requirements:
+Deadline to submit March 10
+There are poster templates on the uidaho page https://www.uidaho.edu/engr/events/expo/capstone
+Setup happens Thursday 27th afternoon. 5/530 is deans reception with food.
+Provided with table, tablecloth, easel.
+There is an awards ceremony. Recommended that we come back for that. Also go to keynote address. 
+Build an elevator pitch for the project. Have varying levels of detail for the wide audience. 
+We do need to sign up for booth.
+
+Snapshot day:
+Have a well put together poster. 
