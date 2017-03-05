@@ -41,7 +41,6 @@ Deliverables:
 -generate effects from math have some effects with input parameters like duration or frequency
 -have an online repository of effects that any user can draw from and add to. Create effects from a subset of current animation. generate effects from math have some effects with input parameters like duration or frequency. report effects for deletion on s3.http://docs.ceph.com/docs/master/radosgw/s3/cpp/
 -select and edit multiple frames at a time
--
 
 Problem statement:
 The current tower lights animator is lacking in functionality and limits the creativity of an artist creating animations. It provides no functionality for creating animations for the marching band glasses light shows and is difficult for users to install. We want anyone to be able to create animations using this software intuitively and with great flexibility and powerful tools. Over the next year, we plan to integrate audio playback in the animator, increase the number of pre-built effects and improve how they are integrated into an animation, improve the ease of use of the program, and expand the scope of the animator to build shows for other displays.
