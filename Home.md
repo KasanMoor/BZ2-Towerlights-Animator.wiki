@@ -32,3 +32,16 @@ We do need to sign up for booth.
 
 Snapshot day:
 Have a well put together poster. 
+
+Deliverables:
+-sync audio playback. select a wav file to play back with the animation.
+-have a separate way to create animations for the marching band. I think this is best achieved by creating a list of short animations that are tied to buttons that an operator has to push in the player, for timing reasons. IE effect 1: blink alternating red and green for 5 seconds. hotkey: 1. Its like any musical or play, someone needs to run the lights by hand. generate a list of effects that are all tied to a hotkey and export that in a way that can be understood by the player. 
+-Ability to type text and generate a string of letters that can be displayed. 
+-have a menu interface for inserting effects into animations. make it easy for effects to be created and added to the program ie create the effect and add it to a list for call back later. 
+-generate effects from math have some effects with input parameters like duration or frequency
+-have an online repository of effects that any user can draw from and add to. Create effects from a subset of current animation. generate effects from math have some effects with input parameters like duration or frequency. report effects for deletion on s3.http://docs.ceph.com/docs/master/radosgw/s3/cpp/
+-select and edit multiple frames at a time
+-
+
+Problem statement:
+The current tower lights animator is lacking in functionality and limits the creativity of an artist creating animations. It provides no functionality for creating animations for the marching band glasses light shows and is difficult for users to install. We want anyone to be able to create animations using this software intuitively and with great flexibility and powerful tools. Over the next year, we plan to integrate audio playback in the animator, increase the number of pre-built effects and improve how they are integrated into an animation, improve the ease of use of the program, and expand the scope of the animator to build shows for other displays.
