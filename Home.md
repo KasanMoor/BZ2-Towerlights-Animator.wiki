@@ -52,3 +52,7 @@ Finish design specs and documentation
    Brewster: class diagrams
    Bjork: use case diagrams
 Create documentation directory, Brewster
+
+files for upload need to be on the udrive 2016-2017
+have the wiki page reflect project status by end of semester
+put specifications into a table
